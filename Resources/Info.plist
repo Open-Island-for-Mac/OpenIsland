@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleDisplayName</key>
+	<string>Open Island</string>
+	<key>CFBundleExecutable</key>
+	<string>Island</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>io.github.open-island-for-mac.openisland</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>Open Island</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>__VERSION__</string>
+	<key>CFBundleVersion</key>
+	<string>__BUILD__</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.utilities</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>26.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Open Island shows your next meeting in the Dynamic Island, with a countdown and a Join button.</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSHumanReadableCopyright</key>
+	<string>A Dynamic Island for the MacBook notch.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Open Island listens when you press ⌥⇧Space so you can ask Apple Intelligence a question by voice.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Open Island turns what you say into text on this Mac to answer your question.</string>
+	<key>NSAudioCaptureUsageDescription</key>
+	<string>Open Island listens to what your Mac is playing so the bars and glow move with the music. The sound is analysed on this Mac and never recorded.</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Open Island makes notes and reminders, switches Dark Mode and plays songs in Music when you ask it to, and marks songs as favourites in Music when you click the star.</string>
+</dict>
+</plist>

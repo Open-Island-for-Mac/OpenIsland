@@ -1,0 +1,21 @@
+# Homebrew cask for Open Island. scripts/release.sh fills in the version and checksum and writes the
+# result to build/open-island.rb; it lives in the Open-Island-for-Mac/homebrew-open-island tap as Casks/open-island.rb.
+cask "open-island" do
+  version "@VERSION@"
+  sha256 "@SHA256@"
+
+  url "https://github.com/Open-Island-for-Mac/OpenIsland/releases/download/v#{version}/OpenIsland-#{version}.dmg"
+  name "Open Island"
+  desc "Free, open-source Dynamic Island for the MacBook notch"
+  homepage "https://open-island-for-mac.github.io/OpenIsland/"
+
+  depends_on arch: :arm64
+  depends_on macos: ">= :tahoe"
+
+  app "Open Island.app"
+
+  zap trash: [
+    "~/Library/Application Support/Open Island",
+    "~/Library/Preferences/io.github.open-island-for-mac.openisland.plist",
+  ]
+end

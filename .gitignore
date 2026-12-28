@@ -1,0 +1,20 @@
+# Build output
+.build/
+build/
+.swiftpm/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# macOS
+.DS_Store
+
+# Development notes and screenshots that aren't part of the app.
+# The research page uses images from other sites, so it stays local.
+docs/research/
+
+# Old development renders
+docs/*.png
+
+# Local tools
+.claude/
